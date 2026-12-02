@@ -113,8 +113,8 @@ Why (at most 40 words): Skill loading keeps only the short descriptions plus the
 
 ### Q3
 
-Number:
-Why (at most 40 words):
+Number: 1152.2   
+Why (at most 40 words): With γ = 0 the agent cares only about the next reward. A business needs long-term results: the agent can choose a fast step now that brings losses later, like closing invoices without checking.
 
 ### Q4
 
