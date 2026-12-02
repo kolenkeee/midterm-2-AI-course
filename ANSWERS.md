@@ -103,8 +103,8 @@ Remaining risk: a tired person can still approve the 800000 KZT payment from the
 
 ### Q1
 
-Number:
-Why (at most 40 words):
+Number: 3.683
+Why (at most 40 words): More thinking costs 4 times more tokens but gives only 7 points more accuracy. The model can also overthink an easy question and change a right answer. Use a big budget only when the question needs it.
 
 ### Q2
 
