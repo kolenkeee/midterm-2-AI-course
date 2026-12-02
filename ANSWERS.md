@@ -118,8 +118,8 @@ Why (at most 40 words): With γ = 0 the agent cares only about the next reward. 
 
 ### Q4
 
-Number:
-Why (at most 40 words):
+Number: -204000
+Why (at most 40 words): Better reward: +400 for every correct invoice and -5000 for every wrong one. The agent could still game it by closing only easy invoices and leaving hard ones open, so we also need to count open invoices.
 
 ### Q5
 
