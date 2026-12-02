@@ -40,8 +40,8 @@ What that lets you say (one sentence): The intervals overlap, so with 40 test in
 
 | design | chance of 5 correct in a row | expected wrong invoices per night |
 |---|---|---|
-| agent | | |
-| workflow | | |
+| agent | 0.7738 | 87.5 |
+| workflow | 0.4437 | 262.5 |
 
 ### 1e. Decision (at most 150 words)
 
