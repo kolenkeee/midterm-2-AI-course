@@ -55,21 +55,21 @@ I choose a hybrid. Messy invoices go to the agent, and kzt and usd invoices go t
 
 | call | decision (allow / ask / deny) |
 |---|---|
-| C01 | |
-| C02 | |
-| C03 | |
-| C04 | |
-| C05 | |
-| C06 | |
-| C07 | |
-| C08 | |
-| C09 | |
-| C10 | |
-| C11 | |
-| C12 | |
-| C13 | |
-| C14 | |
-| C15 | |
+| C01 | allow |
+| C02 | allow |
+| C03 | allow |
+| C04 | allow |
+| C05 | allow |
+| C06 | ask |
+| C07 | deny |
+| C08 | deny |
+| C09 | ask |
+| C10 | allow |
+| C11 | allow |
+| C12 | allow |
+| C13 | ask |
+| C14 | allow |
+| C15 | allow |
 
 ### 2b. Two calls that should never have been allowed
 
