@@ -108,8 +108,8 @@ Why (at most 40 words): More thinking costs 4 times more tokens but gives only 7
 
 ### Q2
 
-Number:
-Why (at most 40 words):
+Number: 9900
+Why (at most 40 words): Skill loading keeps only the short descriptions plus the body of the skill that is used. In an agent the context is sent again at every step, so the saved tokens are saved again at every step.
 
 ### Q3
 
