@@ -25,16 +25,16 @@ Fingerprint: 4d206311
 
 | design | correct (of 40) | success rate | lower | upper |
 |---|---|---|---|---|
-| agent | | | | |
-| workflow | | | | |
+| agent | 38 | 0.95 | 0.8350 | 0.9862 |
+| workflow | 34 | 0.85 | 0.7093 | 0.9294 |
 
 | design | kzt (of 16) | usd (of 12) | messy (of 12) |
 |---|---|---|---|
-| agent | | | |
-| workflow | | | |
+| agent | 16 | 12 | 10 |
+| workflow | 15 | 11 | 8 |
 
-Do the two overall intervals overlap (yes / no):
-What that lets you say (one sentence):
+Do the two overall intervals overlap (yes / no): yes
+What that lets you say (one sentence): The intervals overlap, so with 40 test invoices we can not say that one design is really better than the other.
 
 ### 1d. Reliability
 
