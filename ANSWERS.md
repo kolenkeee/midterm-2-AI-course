@@ -9,8 +9,7 @@ Fingerprint: 4d206311
 > decimal point and a normal minus sign (-44000). Give costs to at least 4 significant digits.
 
 ## AI-use declaration
-
-(About half a page: which assistants or tools you used and for what. If you used none, say so.)
+I used Claude Opus 5.5. Claude helped me understand the task. For the other answers I consulted with Claude, but I did all the calculations myself and wrote the answers myself. I made my data in Google Colab with my username and the code from the board. I ran the code in my notebook, and my numbers match. I read all my answers before sending them. There was a bad text in the log for the AI. We used it as an incident in Part 2.
 
 ## Part 1: Agent or workflow?
 
