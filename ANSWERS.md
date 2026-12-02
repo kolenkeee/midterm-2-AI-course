@@ -45,9 +45,9 @@ What that lets you say (one sentence): The intervals overlap, so with 40 test in
 
 ### 1e. Decision (at most 150 words)
 
-Chosen design (agent / workflow / hybrid):
+Chosen design (agent / workflow / hybrid): hybrid
 
-(Your decision, using cost, intervals, the invoice types and reliability. Say what you give up.)
+I choose a hybrid. Messy invoices go to the agent, and kzt and usd invoices go to the workflow. The agent got 38 of 40 right (0.95, interval 0.835 to 0.986) and the workflow got 34 of 40 (0.85, interval 0.709 to 0.929). The intervals overlap, so I can not say that the agent is better. Messy invoices are the worst type for both designs: the agent got 10 of 12 and the workflow only 8 of 12. On kzt and usd the workflow is almost as good (15 of 16 and 11 of 12) and it is about three times cheaper (4302 USD vs 12596 USD per year). The agent gets more autonomy only where it is needed. What I give up: on kzt and usd the workflow made 2 mistakes where the agent made 0, and messy invoices still cost more.
 
 ## Part 2: The harness that says no
 
