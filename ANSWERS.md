@@ -123,5 +123,5 @@ Why (at most 40 words): Better reward: +400 for every correct invoice and -5000 
 
 ### Q5
 
-Number:
-Why (at most 40 words):
+Number: 151200
+Why (at most 40 words): A function approximator can learn from similar states and works with states it never saw, and it needs much less memory. But it can generalize wrong and give bad actions with high confidence, and training can be unstable.
