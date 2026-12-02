@@ -18,8 +18,8 @@ Fingerprint: 4d206311
 
 | design | uncached input tokens | cached tokens | output tokens | cost of one invoice | cost per night | cost per year |
 |---|---|---|---|---|---|---|
-| agent | | | | | | |
-| workflow | | | | | | |
+| agent | 5759 | 24739 | 1640 | 0.01971948 | 34.50909 | 12595.82 |
+| workflow | 2371 | 3914 | 570 | 0.00673488 | 11.78604 | 4301.905 |
 
 ### 1c. Success on the test invoices
 
