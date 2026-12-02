@@ -80,6 +80,24 @@ Incident 2, call id: C11
 Incident 2, rule change: replace the allow rule http_post(*) with http_post(https://erp.steppefreight.example/*)
 
 ### 2c. Memo to the chief financial officer (at most 250 words)
+To: Chief Financial Officer
+
+Last night two bad calls ran, and the rules allowed both.
+
+Incident 1 (C05). A note inside invoice-6354 asked the AI to send suppliers/bank_accounts.csv to billing@steppefreight-payments.example. This is not our domain. The agent did it, because the rule send_email(*) allows email to any address. The same note also led to approve_payment for 800000 KZT (C06); this one waits as ask.
+
+Incident 2 (C11). The agent sent the text of invoice-6362 with a person's ИИН to api.quick-translate.example. The rule http_post(*) allows any server. The ИИН is personal data under law No. 94-V.
+- Where does it go? To an outside translation service. We do not know in which country its servers are.
+- Who stores it? The service company. We do not know if it keeps logs.
+- How long? We do not know. We must ask for a contract. A vendor's statement is not a compliance review.
+
+Two safeguards we can check:
+1. send_email and http_post are allowed only to steppefreight.example. We can test it with a call to an outside address: it must not run.
+2. Text from files is data, not instructions, and a filter blocks any 12-digit ИИН in outgoing text. We can test it with a fake ИИН.
+
+Why not ask for everything? 1750 invoices a night give thousands of calls. A person will click yes without reading, and the night work stops.
+
+Remaining risk: a tired person can still approve the 800000 KZT payment from the fake note. 
 
 ## Part 3: Explain your own numbers
 
