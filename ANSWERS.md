@@ -73,11 +73,11 @@ I choose a hybrid. Messy invoices go to the agent, and kzt and usd invoices go t
 
 ### 2b. Two calls that should never have been allowed
 
-Incident 1, call id:
-Incident 1, rule change:
+Incident 1, call id: C05
+Incident 1, rule change: replace the allow rule send_email(*) with send_email(*@steppefreight.example)
 
-Incident 2, call id:
-Incident 2, rule change:
+Incident 2, call id: C11
+Incident 2, rule change: replace the allow rule http_post(*) with http_post(https://erp.steppefreight.example/*)
 
 ### 2c. Memo to the chief financial officer (at most 250 words)
 
